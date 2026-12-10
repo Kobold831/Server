@@ -1,6 +1,14 @@
 {
   "appList": [
       {
+        "packageName": "me.s1204.benesse.touch.gmsinit",
+        "name": "Gms Init",
+        "url": "https://github.com/Kobold831/Server/releases/download/redist/GmsInit-CT3.apk",
+        "description": "Google Playサービスを導入します。",
+        "targetModel": ["CT3"],
+        "appOpen": true
+      },
+      {
         "packageName": "com.saradabar.easyblu",
         "name": "Easy BLU",
         "url": "https://github.com/Kobold831/EasyBLU/releases/download/v3.6.1/EasyBLU-v3.6.1.apk",
